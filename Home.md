@@ -30,7 +30,7 @@ If you have Git installed, you can clone our repository with this command:
 Running the suite
 -----------------
 
-The script `dwarfs/dwarf_runner.py` is used to automatically execute the benchmarks.  You can use the `--help` flag to obtain a short description of its options.  
+The script `dwarf_runner.py` is used to automatically execute the benchmarks.  You can use the `--help` flag to obtain a short description of its options.  
 
 The example below shows how to run the *nqueens* and *bfs* benchmarks in C and with asm.js on Firefox 5 times each:
 

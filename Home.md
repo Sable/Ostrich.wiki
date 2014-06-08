@@ -1,7 +1,7 @@
 Ostrich
 =======
 
-Ostrich is a benchmark suite developed in the Sable Lab at McGill University with the objective of studying the performance of JavaScript for numerical code.  Version of the benchmarks are available in C/C++, JavaScript, OpenCL and WebCL.  Ostrich implements 12 out of 13 dwarfs, classes of numerical algorithm.  Here are our benchmarks so far:
+Ostrich is a benchmark suite developed in the Sable Lab at McGill University with the objective of studying the performance of JavaScript and WebCL for numerical code.  Version of the benchmarks are available in C/C++, JavaScript, OpenCL and WebCL.  Ostrich implements 12 out of 13 dwarfs, classes of numerical algorithm.  Here are our benchmarks so far:
 
 * back-prop: a machine-learning algorithm that trains the weights of connecting nodes on a layered neural network
 * bfs: a breadth-first search algorithm that assigns to each node of a randomly generated graph its distance from a source node

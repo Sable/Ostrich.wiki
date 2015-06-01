@@ -56,6 +56,6 @@ The example below shows how to run the *nqueens* and *bfs* benchmarks in C and w
 If you run the benchmarks on Firefox, make sure that the two following settings (modifiable in `about:config`) are properly configured:
 
     dom.max_script_run_time = 0
-    toolkit.startup.max_resumed_crashes = 0
+    toolkit.startup.max_resumed_crashes = -1
 
 The first setting prevents Firefox from prompting the user if the script takes too long; the second will prevent Firefox from prompting the user to start the browser in safe mode due to being killed too often by the script.

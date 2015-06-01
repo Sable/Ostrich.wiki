@@ -27,6 +27,16 @@ If you have Git installed, you can clone our repository with this command:
     $ git clone https://github.com/Sable/Ostrich.git
 
 
+Dependencies
+------------
+
+Our scripts have the following Python dependencies:
+ * cherrypy
+
+If you are executing the script from a machine on which you do not have admin rights, the dependencies can be installed using pip:
+    $ pip install --user <dependencies>
+
+
 Running the suite
 -----------------
 

@@ -30,10 +30,14 @@ If you have Git installed, you can clone our repository with this command:
 Dependencies
 ------------
 
-Our scripts have the following Python dependencies:
+The Benchmark suite needs a few external tools to compile and run the benchmarks:
+ * Emscripten (http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html)
+
+
+The runner script in Python also has dependencies that need to be manually installed:
  * cherrypy
 
-If you are executing the script from a machine on which you do not have admin rights, the dependencies can be installed using pip:
+If you are executing the script from a machine on which you do not have admin rights, the Python dependencies can be installed using pip:
 
     $ pip install --user <dependencies>
 

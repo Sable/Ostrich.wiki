@@ -35,10 +35,25 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | short-name    | String | Short, memorable, easy to remember, unique amongst the suite. Should be the same as the directory name for the benchmark | "lud"      |
 | description   | String | Long description of what the benchmark is computing | "In numerical analysis, Lower-Upper Decomposition [...]"|
 | version       | String | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
+| languages     | Array of Strings | List of language implementations | ["c", "js"] |
 
 ## Version number convention
 
 "X.Y.Z" where X is incremented after a source code change that modify the output of the benchmark for the same input, Y is incremented if it might have an effect on performance, and Z is incremented in the change is cosmetic and does not change either correctness or the performance characteristics of the program.
+
+## List of language implementations
+
+All names should be lower-case and be the short mnemonic names people use to refer to these languages. Equivalence table:
+
+| canonical language name | covers |
+| ----------------------- | -------|
+| c                       | C,c    |
+| js                      | JavaScript, javascript |
+| matlab                  | MATLAB, matlab |
+| opencl                  | OpenCL, opencl |
+| webcl                   | WebCL, webcl |
+
+
 
 
  

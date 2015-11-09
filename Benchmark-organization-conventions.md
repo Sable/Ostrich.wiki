@@ -1,11 +1,17 @@
-Every benchmark follows the following conventions in order to be integrated with the other tools of the suite. Requirements and guidelines for every files follow.
+Every benchmark follows the following conventions in order to be integrated with the other tools of the suite. Requirements and guidelines for every file follow.
 
     short-name/                      % Unique, memorable, short name for the benchmark
         +- Makefile (with capital M) % Driver file for preparing the benchmark to be run, or compiled by   other tools
+        +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
+        +- input/                    % Generated directory with input data obtained running 'make input'
+            +- small                 
+            +- medium
+            +- large
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
         +- language-1/               % Source code for language 1      
-            +- file1.ext
-            +- ...
+            +- core-computation.ext
+            +- runner.ext
+            +- misc/                 % Language-specific and benchmark-specific information and support files 
         +- language-2/
             +- ...
 
@@ -23,6 +29,20 @@ It needs to support at least the following targets:
 
 TODO
 
+# misc (Miscellaneous)
+
+Supporting files and information that is common for all language implementations. Language-specific information should go into the directory for the particular language implementation.
+
+# input
+
+Generated once the first time the benchmark is prepared. 
+
+A 'small'-sized input should take in the order of 0.1 second or less for the reference C implementation to run and is mainly used to quickly ensure correctness of code transformations on the entire benchmark suite. 
+
+A 'medium'-sized input should take in the order of 1-10 seconds for the reference C implementation to and is suitable for performance evaluation of numerical programs (since the other language implementations might be multiple times slower).
+
+A 'large'-sized input should take more than 10 seconds to run for the reference C implementation and is used to stress test the implementation and see if the results for the "medium"-sized version still hold on larger inputs.
+
 # benchmark.json
 
 This provides meta-information to be used by tools to pull required dependencies to setup the benchmark, run the benchmark, automatically create tables and figures for reports and papers, etc. 
@@ -39,7 +59,7 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 
 ## Version number convention
 
-"X.Y.Z" where X is incremented after a source code change that modify the output of the benchmark for the same input, Y is incremented if it might have an effect on performance, and Z is incremented in the change is cosmetic and does not change either correctness or the performance characteristics of the program.
+"X.Y.Z" where X is incremented after a source code change that modify the output of the benchmark for the same input, Y is incremented if it might have an effect on performance, and Z is incremented in the change is cosmetic and does not change either correctness or the performance characteristics of the program (ex: benchmark directory structure or comments in the source code).
 
 ## List of language implementations
 

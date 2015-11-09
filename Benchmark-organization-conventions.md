@@ -29,7 +29,7 @@ This provides meta-information to be used by tools to pull required dependencies
 
 It needs to be a valid JSON file according to JSON linters, and have the following properties:
 
-| Name          | Type | Value           | Exemple  |
+| Name          | Type | Value           | Example  |
 | ------------- | ---- |:-------------: | -----:   |
 | name          | String | Long name for the benchmark, should spell out acronyms  | "Lower-Upper Decomposition"   |
 | short-name    | String | Short, memorable, easy to remember, unique amongst the suite. Should be the same as the directory name for the benchmark | "lud"      |

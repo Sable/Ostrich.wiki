@@ -45,7 +45,7 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 
 All names should be lower-case and be the short mnemonic names people use to refer to these languages. Equivalence table:
 
-| canonical language name | covers |
+| Canonical Language Name | Covered Cases |
 | ----------------------- | -------|
 | c                       | C,c    |
 | js                      | JavaScript, javascript |

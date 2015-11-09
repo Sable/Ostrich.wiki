@@ -34,7 +34,7 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | name          | String | Long name for the benchmark, should spell out acronyms  | "Lower-Upper Decomposition"   |
 | short-name    | String | Short, memorable, easy to remember, unique amongst the suite. Should be the same as the directory name for the benchmark | "lud"      |
 | description   | String | Long description of what the benchmark is computing | "In numerical analysis, Lower-Upper Decomposition [...]"|
-| version       | Sting (Tuple of dot separated numbers) | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
+| version       | String | Version number for the benchmark ("X.Y.Z") | "1.0.2" |
 
 ## Version number convention
 

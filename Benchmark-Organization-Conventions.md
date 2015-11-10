@@ -17,7 +17,7 @@ Every benchmark follows the following conventions in order to be integrated with
 
 # short-name
 
-This is the name of the benchmark that people will be repeating over and over again both to mentally access it on the filesystem, think about the results, and explain their empirical results orally in team meetings and presentations. Ideally it should be 2-3 syllables, short to type, easy to remember. Otherwise, if the name comes from another benchmark suite and is well established, that should take priority over the previous requirement.
+This is the name of the benchmark that people will be repeating over and over again both to access it on the filesystem, think about the results, and explain their empirical results orally in team meetings and presentations. Ideally it should be 2-3 syllables, short to type, easy to remember. Otherwise, if the name comes from another benchmark suite and is well established, that should take priority over the previous requirement.
 
 The name should be all lowercase.
 

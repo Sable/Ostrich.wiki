@@ -22,13 +22,15 @@ This is the name of the benchmark that people will be repeating over and over ag
 
 The name should be all lowercase.
 
-# Makefile
+# short-name/Makefile
 
 The Makefile takes the source code, generate multiple versions given experimentation parameters, and output different versions according to particular experiments. 
 
 It needs to support at least the following targets:
 
-TODO
+    | Target               | Explanation                                                              |
+    | -------------------- | :----------------------------------------------------------------------: |
+    | make input/all       | Generate the small, medium, and large input data files in the input dir. |
 
 # misc (Miscellaneous)
 

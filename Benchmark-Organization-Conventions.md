@@ -29,10 +29,17 @@ The Makefile takes the source code, generate multiple versions given experimenta
 It needs to support at least the following targets:
 
 | Target          | Explanation                                                              |
-| :-------------: | :----------------------------------------------------------------------: |
+| :-------------  | :----------------------------------------------------------------------  |
 | input/all       | Generate the small, medium, and large input data files in the input dir. |
-| bench LANG=name | <p>Generate the runnable code for language <name>, defaults to 'c'.
-                    (Optional) RUN_DIR=<path> Specify the directory in which to create the runnable code</p> |
+| input/small     | Generate the small input in the input dir.                               |
+| input/medium    | Generate the medium input in the input dir.                              |
+| input/large     | Generate the large input in the input dir.                               |
+| bench           | Generate the runnable code for LANG=*name*, where *name* defaults to 'c'.|
+
+| Options         | Explanation                                                              |
+| :-------------  | :----------------------------------------------------------------------  |
+| RUN_DIR         | Output directory for running code generation.                            | 
+
 
 # misc (Miscellaneous)
 

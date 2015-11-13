@@ -28,9 +28,9 @@ The Makefile takes the source code, generate multiple versions given experimenta
 
 It needs to support at least the following targets:
 
-| Target               | Explanation                                                              |
-| -------------------- | :----------------------------------------------------------------------: |
-| make input/all       | Generate the small, medium, and large input data files in the input dir. |
+| Target          | Explanation                                                              |
+| --------------- | :----------------------------------------------------------------------: |
+| input/all       | Generate the small, medium, and large input data files in the input dir. |
 
 # misc (Miscellaneous)
 

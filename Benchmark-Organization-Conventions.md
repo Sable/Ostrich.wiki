@@ -4,9 +4,9 @@ Every benchmark follows the following conventions in order to be integrated with
         +- Makefile (with capital M) % Driver file for preparing the benchmark to be run, or compiled by   other tools
         +- misc/                     % Benchmark-specific information and supporting files that may be used to generate inputs or may be common to all language implementations 
         +- input/                    % Generated directory with input data obtained running 'make input'
-            +- small                 
-            +- medium
-            +- large
+            +- small.txt                 
+            +- medium.txt
+            +- large.txt
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
         +- language-1/               % Source code for language 1
             +- Makefile (with capital M)      

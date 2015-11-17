@@ -9,7 +9,8 @@ Every benchmark follows the following conventions in order to be integrated with
             +- large.txt
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
         +- language-1/               % Source code for language 1
-            +- Makefile (with capital M)      
+            +- Makefile (with capital M)
+            +- language.json      
             +- core-computation.ext
             +- runner.ext
             +- misc/                 % Language-specific and benchmark-specific information and support files 

@@ -70,7 +70,7 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 | languages     | Array of Strings | List of language implementations with their canonical language name (see below) | ["c", "js"] |
 | input-size    |  Object | Values for various sizes of input | {small:1, medium:10, large:100} |
 | input-ext     | String  | Input file extension | "csv" |
-| random-seed   | Number  | Random seed for data generation and random algorithms |
+| random-seed   | Number  | Random seed for data generation and random algorithms | 1337 |
 
 ## Version number convention
 

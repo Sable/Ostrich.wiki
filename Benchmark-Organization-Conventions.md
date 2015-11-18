@@ -8,13 +8,20 @@ Every benchmark follows the following conventions in order to be integrated with
             +- medium.txt
             +- large.txt
         +- benchmark.json            % Meta-information about the benchmark, that can be processed by tools
-        +- language-1/               % Source code for language 1
+        +- implementation-short-name/               % Source code for language 1
             +- Makefile (with capital M)
-            +- language.json      
+            +- implementation.json      
             +- core-computation.ext
-            +- runner.ext
-            +- misc/                 % Language-specific and benchmark-specific information and support files 
-        +- language-2/
+            +- misc/                 % Implementation-specific and benchmark-specific information and support files
+            +- compilers/
+                +- compiler-short-name-1/
+                    +- compiler.json   % Benchmark-specific compilation options
+                    +- runner.ext      % Runner file
+               
+                +- compiler-short-name-2/
+                    +- ...
+             
+        +- implementation-short-name-2/
             +- ...
 
 # short-name

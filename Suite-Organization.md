@@ -31,8 +31,9 @@
                     +- ...
             +- experiment-1/
                 +- run/
-                    +- <config>-<date-time>/
+                    +- <compilation-configuration-hash>/
                         +- ...
+                    +- ...
                 +- results/
                     +- <config>-<date-time>/ 
                          +- results.json

@@ -25,9 +25,20 @@
             +- configuration-short-name-2.json
             +- ...
         +- results
+            +- latest/
+                +- results.json
+                +- reports/
+                    +- ...
             +- experiment-1/
-                +- results-configuration-date.json
-                +- results-configuration-date-2.json
+                +- run/
+                +- results/
+                    +- <config>-<date-time>/ 
+                         +- results.json
+                         +- reports/
+                             +- latex-tables.tex
+                             +- markdown.txt
+                             +- graphs
+                    +- <config>-<date-time>.json
                 +- ...
             +- experiment-2/
             +- ...

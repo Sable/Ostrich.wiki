@@ -17,8 +17,8 @@
             +- compiler-short-name-2/
             +- ...
         +- experiments
-            +- experiment-1.json
-            +- experiment-2.json
+            +- experiment-short-name-1.json
+            +- experiment-short-name-2.json
             +- ...
         +- configurations
             +- configuration-short-name-1.json
@@ -29,7 +29,7 @@
                 +- results.json
                 +- reports/
                     +- ...
-            +- experiment-1/
+            +- experiment-short-name-1/
                 +- run/
                     +- <compilation-configuration-hash>/
                         +- ...
@@ -42,6 +42,6 @@
                              +- markdown.txt
                              +- graphs
                     +- ...
-            +- experiment-2/
+            +- experiment-short-name-2/
             +- ...
         +- utilities

@@ -31,6 +31,8 @@
                     +- ...
             +- experiment-1/
                 +- run/
+                    +- <config>-<date-time>/
+                        +- ...
                 +- results/
                     +- <config>-<date-time>/ 
                          +- results.json

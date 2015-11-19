@@ -38,8 +38,7 @@
                              +- latex-tables.tex
                              +- markdown.txt
                              +- graphs
-                    +- <config>-<date-time>.json
-                +- ...
+                    +- ...
             +- experiment-2/
             +- ...
         +- utilities

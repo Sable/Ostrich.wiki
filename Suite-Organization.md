@@ -20,10 +20,6 @@
             +- experiment-short-name-1.json
             +- experiment-short-name-2.json
             +- ...
-        +- configurations
-            +- configuration-short-name-1.json
-            +- configuration-short-name-2.json
-            +- ...
         +- results
             +- latest/
                 +- results.json

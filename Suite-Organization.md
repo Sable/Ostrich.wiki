@@ -1,7 +1,7 @@
     Ostrich/
         +- Makefile
         +- suite.json
-        +- src/
+        +- benchmarks/
             +- benchmark-short-name-1/
                 +- ...
             +- benchmark-short-name-2/

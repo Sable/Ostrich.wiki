@@ -33,6 +33,8 @@ Dependencies
 The Benchmark suite needs a few external tools to compile and run the benchmarks:
  * Emscripten (http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html) to compile the C benchmarks to asmjs
  * Matjuice (https://github.com/Sable/matjuice) to compile the Matlab benchmarks to js
+ * Node.js
+ * Python/Numpy
 
 Both should be put in a 'dependencies' folder at the root of the project.
 

@@ -82,7 +82,10 @@ It needs to be a valid JSON file according to JSON linters, and have the followi
 
 ## Version number convention
 
-"X.Y.Z" where X is incremented after a source code change that modify the output of the benchmark for the same input, Y is incremented if it might have an effect on performance, and Z is incremented in the change is cosmetic and does not change either correctness or the performance characteristics of the program (ex: benchmark directory structure or comments in the source code).
+"X.Y.Z" where:
+* X is incremented after a source code change that modify the output of the benchmark for the same input
+* Y is incremented if it might have an effect on performance
+* Z is incremented in the change is cosmetic and does not change either correctness or the performance characteristics of the program (ex: benchmark directory structure or comments in the source code)
 
 ## List of language implementations
 
